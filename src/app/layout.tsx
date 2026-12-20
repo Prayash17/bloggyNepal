@@ -36,6 +36,10 @@ export const metadata: Metadata = {
     google: "ptiZgLG_l5VaFlu04WYsGAD-I7wHkESwJvX-v4zwzt8",
   },
 
+  other: {
+    "google-adsense-account": "ca-pub-6190370935820517",
+  },
+
   robots: {
     index: true,
     follow: true,
